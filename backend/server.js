@@ -46,7 +46,7 @@ app.get('/', (req, res) => {
     database: getDBStatus() ? 'MongoDB Atlas (Connected)' : 'In-Memory Resiliency Mode (Active)',
     endpoints: {
       auth: '/api/auth',
-      products: '/api/products',
+      products: 'axios.get(`${API_URL}/api/products`)',
       cart: '/api/cart',
       wishlist: '/api/wishlist',
       orders: '/api/orders',
