@@ -76,7 +76,13 @@ const ProductsPage = () => {
       }
       if (searchQuery.trim()) {
         const q = searchQuery.toLowerCase().trim();
-        filtered = filtered.filter(p => p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q));
+        filtered = filtered.filter(p =>
+          [p.title, p.description, p.brand, ...(p.aiTags || [])]
+            .filter(Boolean)
+            .join(' ')
+            .toLowerCase()
+            .includes(q)
+        );
       }
       if (inBudgetOnly) {
         filtered = filtered.filter(p => p.price <= remainingBudget);

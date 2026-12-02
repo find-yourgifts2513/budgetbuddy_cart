@@ -37,10 +37,26 @@ api.interceptors.response.use(
 
     if (url.includes('/products/categories/list')) {
       const categories = [
-        { name: "men's clothing", count: 8, sampleImage: initialMockProducts[0].image },
-        { name: "jewelery", count: 6, sampleImage: initialMockProducts[4].image },
-        { name: "electronics", count: 11, sampleImage: initialMockProducts[8].image },
-        { name: "women's clothing", count: 8, sampleImage: initialMockProducts[14].image }
+        {
+          name: "men's clothing",
+          count: initialMockProducts.filter(product => product.category === "men's clothing").length,
+          sampleImage: initialMockProducts[0].image
+        },
+        {
+          name: "jewelery",
+          count: initialMockProducts.filter(product => product.category === 'jewelery').length,
+          sampleImage: initialMockProducts[4].image
+        },
+        {
+          name: 'electronics',
+          count: initialMockProducts.filter(product => product.category === 'electronics').length,
+          sampleImage: initialMockProducts[8].image
+        },
+        {
+          name: "women's clothing",
+          count: initialMockProducts.filter(product => product.category === "women's clothing").length,
+          sampleImage: initialMockProducts[14].image
+        }
       ];
       return { data: { success: true, categories } };
     }
