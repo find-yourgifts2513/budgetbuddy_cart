@@ -239,7 +239,7 @@ When demonstrating this project to examiners:
 1. Push repository to GitHub.
 2. Link the repository in [Vercel](https://vercel.com).
 3. Set the Root Directory to `frontend`.
-4. Add environment variable: `VITE_API_URL=https://your-backend-service.onrender.com/api`.
+4. Add environment variable: `VITE_API_URL=https://your-backend-service.onrender.com`. The frontend API client adds `/api` automatically; a URL that already ends in `/api` is also supported.
 5. Deploy!
 
 ### Backend Deployment (Render / Railway)
