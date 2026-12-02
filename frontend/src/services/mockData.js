@@ -632,7 +632,7 @@ export const initialMockProducts = [
     mrp: 2499,
     description: 'Bata Comfit Oxford with genuine PU leather upper, cushioned memory foam insole, flexible sole, and anti-skid rubber bottom. Ideal for office, formal occasions and college.',
     category: "men's clothing",
-    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&auto=format&fit=crop',
     rating: { rate: 4.3, count: 820 },
     stock: 70,
     isBestValue: true,
