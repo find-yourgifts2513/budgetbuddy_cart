@@ -1,14 +1,27 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Star, ShoppingCart, Heart, Sparkles, Check, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useCart } from '../../context/CartContext.jsx';
 import { useWishlist } from '../../context/WishlistContext.jsx';
 import { useBudget } from '../../context/BudgetContext.jsx';
+import { initialMockProducts } from '../../services/mockData.js';
 
 const ProductCard = ({ product }) => {
   const { addToCart, cartItems } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
   const { remainingBudget } = useBudget();
+
+  const fallbackImage = initialMockProducts.find(
+    item => item.category.toLowerCase() === product.category?.toLowerCase()
+      && item.image.startsWith('https://images.unsplash.com/')
+      && item.image !== product.image
+  )?.image;
+  const placeholderImage = '/product-placeholder.svg';
+  const [imageSrc, setImageSrc] = useState(product.image);
+
+  useEffect(() => {
+    setImageSrc(product.image);
+  }, [product.image]);
 
   const isFavorited = isInWishlist(product.id);
   const inCart = cartItems.find(i => (i.id || i.productId) === product.id);
@@ -50,10 +63,17 @@ const ProductCard = ({ product }) => {
         className="relative pt-[85%] w-full bg-white dark:bg-slate-800/40 p-6 flex items-center justify-center overflow-hidden block"
       >
         <img
-          src={product.image}
+          src={imageSrc}
           alt={product.title}
           className="absolute inset-0 w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-500"
           loading="lazy"
+          onError={() => {
+            if (fallbackImage && imageSrc !== fallbackImage) {
+              setImageSrc(fallbackImage);
+            } else if (imageSrc !== placeholderImage) {
+              setImageSrc(placeholderImage);
+            }
+          }}
         />
       </Link>
 
