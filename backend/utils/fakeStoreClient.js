@@ -48,7 +48,7 @@ export const fetchEnrichedProducts = async () => {
         mrp: mrp,
         description: item.description,
         category: item.category,
-        image: item.image,
+        image: localMatch?.image || item.image,
         rating: item.rating || { rate: 4.1, count: 120 },
         stock: localMatch?.stock || 40,
         isBestValue,

@@ -1,6 +1,6 @@
 // High-fidelity fallback catalog and mock state for BudgetBuddy Cart
 
-export const initialMockProducts = [
+const sourceMockProducts = [
   {
     id: 1,
     title: 'Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops',
@@ -65,10 +65,10 @@ export const initialMockProducts = [
   },
   {
     id: 5,
-    title: "John Hardy Women's Legends Naga Gold & Silver Dragon Bracelet",
+    title: "John Hardy Women's Gold & Silver Bracelet",
     price: 18999,
     mrp: 24999,
-    description: "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance.",
+    description: "Ornate women's bracelet with gold and silver accents, designed as a distinctive statement piece for everyday or occasion wear.",
     category: 'jewelery',
     image: 'https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg',
     rating: { rate: 4.6, count: 400 },
@@ -96,10 +96,10 @@ export const initialMockProducts = [
   },
   {
     id: 7,
-    title: 'White Gold Plated Princess Cubic Zirconia Ring',
+    title: 'White Gold Plated Pink Cubic Zirconia Ring',
     price: 799,
     mrp: 1999,
-    description: "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Perfect gift for Valentine's, Birthday, Anniversary.",
+    description: "A pink cubic zirconia ring with a white-gold-plated band, suitable for gifting or everyday wear.",
     category: 'jewelery',
     image: 'https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_.jpg',
     rating: { rate: 4.5, count: 420 },
@@ -108,14 +108,14 @@ export const initialMockProducts = [
     isBudgetFriendly: true,
     savingsPercentage: 60,
     alternativeFor: [5, 6],
-    features: ['Tarnish resistant plating', 'Hypoallergenic alloy', 'Velvet pouch']
+    features: ['Pink cubic zirconia center stone', 'White-gold-plated band', 'Hypoallergenic alloy']
   },
   {
     id: 8,
-    title: 'Pierced Owl Rose Gold Plated Stainless Steel Double Flared Tunnel',
+    title: 'Pierced Owl Rose Gold Plated Stainless Steel Hoop Earrings',
     price: 499,
     mrp: 999,
-    description: 'Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Surgical Stainless Steel.',
+    description: 'Rose-gold-plated stainless steel hoop earrings made from 316L surgical steel.',
     category: 'jewelery',
     image: 'https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_.jpg',
     rating: { rate: 4.0, count: 180 },
@@ -124,7 +124,7 @@ export const initialMockProducts = [
     isBudgetFriendly: true,
     savingsPercentage: 50,
     alternativeFor: [5, 6],
-    features: ['316L Surgical steel', 'Double flared', 'Skin friendly']
+    features: ['316L surgical steel', 'Rose gold finish', 'Lightweight everyday design']
   },
   {
     id: 9,
@@ -251,10 +251,10 @@ export const initialMockProducts = [
   },
   {
     id: 17,
-    title: 'Rain Jacket Women Windbreaker Striped Climbing Raincoat',
+    title: 'Lightweight Yellow Waterproof Raincoat',
     price: 1599,
     mrp: 2999,
-    description: 'Lightweight with breathable fabric, packing into small carry pouch. Waterproof function, quick-drying.',
+    description: 'Lightweight waterproof raincoat with an attached hood, quick-drying fabric, and a compact packable design for wet-weather use.',
     category: "women's clothing",
     image: 'https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2.jpg',
     rating: { rate: 4.1, count: 679 },
@@ -283,7 +283,7 @@ export const initialMockProducts = [
   },
   {
     id: 19,
-    title: "Opna Women's Short Sleeve Moisture Wicking Athletic Shirt",
+    title: 'Opna Short Sleeve Moisture Wicking Athletic Shirt',
     price: 499,
     mrp: 999,
     description: 'Lightweight, roomy and highly breathable with moisture wicking fabric.',
@@ -299,10 +299,10 @@ export const initialMockProducts = [
   },
   {
     id: 20,
-    title: "DANVOUY Women's Casual T-Shirt Cotton Striped Casual Top",
+    title: "Women's Casual Striped Cotton T-Shirt",
     price: 699,
     mrp: 1399,
-    description: 'Features: Casual, Short Sleeve, Letter Print, V-Neck, Fashion Tees. Soft with comfortable stretch.',
+    description: 'Casual short-sleeve cotton T-shirt with a striped pattern and a comfortable everyday fit.',
     category: "women's clothing",
     image: 'https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_.jpg',
     rating: { rate: 4.2, count: 145 },
@@ -310,7 +310,7 @@ export const initialMockProducts = [
     isBestValue: true,
     isBudgetFriendly: true,
     savingsPercentage: 50,
-    features: ['Soft hand feel', 'Vibrant striped print']
+    features: ['Soft cotton fabric', 'Short sleeves', 'Striped pattern', 'Everyday casual fit']
   },
   {
     id: 21,
@@ -497,11 +497,11 @@ export const initialMockProducts = [
   },
   {
     id: 32,
-    title: 'Titan Karishma Analog Black Dial Quartz Watch for Men (Stainless Steel)',
+    title: "Titan Karishma Analog White Dial Quartz Watch for Men (Brown Leather Strap)",
     brand: 'Titan',
     price: 1895,
     mrp: 2495,
-    description: 'Titan Karishma watch featuring a sleek sunray black dial with golden hands and indices, polished stainless steel case and metal strap, and 3 ATM water resistance.',
+    description: 'Titan Karishma analog watch with a white dial, brown leather strap, and 3 ATM water resistance.',
     category: 'jewelery',
     image: 'https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&auto=format&fit=crop',
     rating: { rate: 4.7, count: 1120 },
@@ -509,15 +509,15 @@ export const initialMockProducts = [
     isBestValue: true,
     isBudgetFriendly: false,
     savingsPercentage: 24,
-    features: ['Precision quartz movement', 'Mineral glass crystal', '24-month manufacturer warranty']
+    features: ['Precision quartz movement', 'White dial', 'Brown leather strap', '24-month manufacturer warranty']
   },
   {
     id: 33,
-    title: 'GIVA 925 Sterling Silver Classic Solitaire Zircon Pendant with Box Chain',
+    title: 'GIVA 925 Sterling Silver Crescent Moon Pendant with Box Chain',
     brand: 'GIVA',
     price: 1399,
     mrp: 2999,
-    description: 'Handcrafted in genuine 925 sterling silver with rhodium e-coat to prevent tarnish. Adorned with AAA+ quality brilliant cubic zirconia solitaire stone.',
+    description: 'Handcrafted in 925 sterling silver with a crescent moon pendant and sparkling zircon accents on a box chain.',
     category: 'jewelery',
     image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&auto=format&fit=crop',
     rating: { rate: 4.8, count: 950 },
@@ -525,7 +525,7 @@ export const initialMockProducts = [
     isBestValue: true,
     isBudgetFriendly: true,
     savingsPercentage: 53,
-    features: ['925 Silver Hallmark', 'AAA+ Grade Cubic Zirconia', 'Includes GIVA Authenticity Certificate']
+    features: ['925 Silver Hallmark', 'Crescent moon pendant', 'Sparkling zircon accents']
   },
   {
     id: 34,
@@ -646,11 +646,11 @@ export const initialMockProducts = [
   },
   {
     id: 41,
-    title: 'Sugar Cosmetics Matte Attack Transferproof Lipstick (10 Shades)',
-    brand: 'Sugar Cosmetics',
+    title: 'Clinique Long-Wearing Lipstick',
+    brand: 'Clinique',
     price: 599,
     mrp: 999,
-    description: 'Sugar Matte Attack Lipstick with 16-hour long staying power, transfer-proof formula, and intense pigmentation. Infused with Vitamin E for moisturising benefits. Cruelty-free, vegan.',
+    description: 'Clinique lipstick with rich color and a smooth finish, designed for comfortable wear in a range of shades.',
     category: "women's clothing",
     image: 'https://images.unsplash.com/photo-1512207739673-b53b1b0b1b3f?w=600&auto=format&fit=crop',
     rating: { rate: 4.5, count: 1760 },
@@ -658,15 +658,14 @@ export const initialMockProducts = [
     isBestValue: true,
     isBudgetFriendly: true,
     savingsPercentage: 40,
-    features: ['16-hour stay', 'Transfer-proof', 'Vitamin E enriched', 'Vegan & cruelty-free']
+    features: ['Rich color', 'Smooth finish', 'Multiple shades', 'Comfortable wear']
   },
   {
     id: 42,
-    title: 'Crompton Ozone Desert Air Cooler 55L — Evaporative Cooling for Large Rooms',
-    brand: 'Crompton',
+    title: 'Portable Mini Evaporative Air Cooler',
     price: 8999,
     mrp: 12999,
-    description: 'Crompton Ozone 55L Desert Cooler with i-Pure technology, Evafresh + honeycomb pads, 4-way air deflection, auto-fill, and turbo fan for 500 sq.ft room coverage. 3-year warranty.',
+    description: 'Compact evaporative air cooler with a front grille, fan, and water reservoir for focused personal cooling.',
     category: 'electronics',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop',
     rating: { rate: 4.3, count: 980 },
@@ -674,7 +673,7 @@ export const initialMockProducts = [
     isBestValue: true,
     isBudgetFriendly: false,
     savingsPercentage: 31,
-    features: ['55L large tank', 'i-Pure anti-bacterial technology', 'Auto-fill function', '3-year brand warranty']
+    features: ['Compact portable design', 'Front grille and fan', 'Water reservoir', 'Personal cooling']
   },
   {
     id: 43,
@@ -711,11 +710,11 @@ export const initialMockProducts = [
   },
   {
     id: 45,
-    title: 'UrbanStep Men\'s Teal Suede Brogue Oxford Shoes',
+    title: 'UrbanStep Men\'s Brown Leather Brogue Oxford Shoes',
     brand: 'UrbanStep',
     price: 2499,
     mrp: 3999,
-    description: 'Distinctive suede Oxford shoes with brogue detailing, a cushioned footbed, and a flexible sole for smart-casual outfits and occasions.',
+    description: 'Brown leather Oxford shoes with brogue detailing, a cushioned footbed, and a flexible sole for smart-casual outfits and occasions.',
     category: "men's clothing",
     image: 'https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=600&auto=format&fit=crop',
     rating: { rate: 4.4, count: 286 },
@@ -723,8 +722,8 @@ export const initialMockProducts = [
     isBestValue: false,
     isBudgetFriendly: false,
     savingsPercentage: 38,
-    aiTags: ['urbanstep', 'shoes', 'footwear', 'oxford', 'brogue', 'formal', 'suede'],
-    features: ['Soft suede upper', 'Brogue detailing', 'Cushioned footbed', 'Flexible outsole']
+    aiTags: ['urbanstep', 'shoes', 'footwear', 'oxford', 'brogue', 'formal', 'leather'],
+    features: ['Brown leather upper', 'Brogue detailing', 'Cushioned footbed', 'Flexible outsole']
   },
   {
     id: 46,
@@ -745,11 +744,11 @@ export const initialMockProducts = [
   },
   {
     id: 47,
-    title: 'Jimmy Choo Women\'s Glitter Pointed-Toe Pumps',
+    title: 'Jimmy Choo Women\'s Pointed-Toe Pumps',
     brand: 'Jimmy Choo',
     price: 18999,
     mrp: 24999,
-    description: 'Elegant pointed-toe pumps with a sparkling finish and slender heel, designed for evening wear, celebrations, and formal occasions.',
+    description: 'Elegant pointed-toe pumps with a patterned finish and slender heel, designed for evening wear, celebrations, and formal occasions.',
     category: "women's clothing",
     image: 'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&auto=format&fit=crop',
     rating: { rate: 4.7, count: 194 },
@@ -758,7 +757,7 @@ export const initialMockProducts = [
     isBudgetFriendly: false,
     savingsPercentage: 24,
     aiTags: ['jimmy choo', 'women', 'shoes', 'footwear', 'heels', 'pumps', 'formal'],
-    features: ['Glitter finish', 'Pointed toe', 'Slim high heel', 'Evening-wear design']
+    features: ['Patterned finish', 'Pointed toe', 'Slim high heel', 'Evening-wear design']
   },
   {
     id: 48,
@@ -795,6 +794,63 @@ export const initialMockProducts = [
     features: ['High-top ankle support', 'Cushioned midsole', 'Durable court traction']
   }
 ];
+
+const productImageById = {
+  1: '/images/products/product-01.jpg',
+  2: '/images/products/product-02.jpg',
+  3: '/images/products/product-16.jpg',
+  4: '/images/products/product-19.jpg',
+  5: '/images/products/product-05.jpg',
+  6: '/images/products/product-06.jpg',
+  7: '/images/products/product-07.jpg',
+  8: '/images/products/product-08.jpg',
+  9: '/images/products/product-09.jpg',
+  10: '/images/products/product-10.jpg',
+  11: '/images/products/product-11.jpg',
+  12: '/images/products/product-12.jpg',
+  13: '/images/products/product-13.jpg',
+  14: '/images/products/product-14.jpg',
+  15: '/images/products/product-16.jpg',
+  16: '/images/products/product-16.jpg',
+  17: '/images/products/product-17.jpg',
+  18: '/images/products/product-19.jpg',
+  19: '/images/products/product-19.jpg',
+  20: '/images/products/product-19.jpg',
+  21: '/images/products/product-21.jpg',
+  22: '/images/products/product-22.jpg',
+  23: '/images/products/product-24.jpg',
+  24: '/images/products/product-23.jpg',
+  25: '/images/products/product-25.jpg',
+  26: '/images/products/product-26.jpg',
+  27: '/images/products/product-27.jpg',
+  28: '/images/products/product-28.jpg',
+  29: '/images/products/product-29.jpg',
+  30: '/images/products/product-31.jpg',
+  31: '/images/products/product-31.jpg',
+  32: '/images/products/product-32.jpg',
+  33: '/images/products/product-33.jpg',
+  34: '/images/products/product-34.jpg',
+  35: '/images/products/product-21.jpg',
+  36: '/images/products/product-25.jpg',
+  37: '/images/products/product-37.jpg',
+  38: '/images/products/product-38.jpg',
+  39: '/images/products/product-38.jpg',
+  40: '/images/products/product-45.jpg',
+  41: '/images/products/product-41.jpg',
+  42: '/images/products/product-42.jpg',
+  43: '/images/products/product-43.jpg',
+  44: '/images/products/product-44.jpg',
+  45: '/images/products/product-45.jpg',
+  46: '/images/products/product-47.jpg',
+  47: '/images/products/product-47.jpg',
+  48: '/images/products/product-48.jpg',
+  49: '/images/products/product-49.jpg'
+};
+
+export const initialMockProducts = sourceMockProducts.map(product => ({
+  ...product,
+  image: productImageById[product.id] ?? product.image
+}));
 
 export const demoUser = {
   _id: '65b1c9a123456789012345u1',
